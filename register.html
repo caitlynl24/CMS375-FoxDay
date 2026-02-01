@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Register for Fox Day</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <h1>Fox Day Event Registration</h1>
+            <p>Choose your adventure and join the fun!</p>
+            <nav>
+                <a href="index.html">Home</a> |
+                <a href="events.php">View Events</a> |
+                <a href="register.html">Register</a>
+            </nav>
+        </header>
+        <main>
+            <h2>Register for an Event</h2>
+            <form action="process.php" method="POST">
+                <label for="name">Student Name:</label><br>
+                <input type="text" id="name" name="name" required>
+                <br><br>
+                <label for="email">Email Address:</label><br>
+                <input type="email" id="email" name="email" required>
+                <br><br>
+                <label for="event">Select an Event:</label><br>
+                <select id="event" name="event" required>
+                    <option value="">-- Choose an Event --</option>
+                    <option value="Mystery Destination Bus Ride">Mystery Destination Bus Ride</option>
+                    <option value="Fox Day Lunch">Fox Day Lunch</option>
+                    <option value="Campus Clue Hunt: Find the Fox">Campus Clue Hunt: Find the Fox</option>
+                    <option value="Photo Booth: Fox Ears Edition">Photo Booth: Fox Ears Edition</option>
+                </select>
+                <br><br>
+                <label for="year">Year:</label><br>
+                <select id="year" name="year">
+                    <option value="Freshman">Freshman</option>
+                    <option value="Sophomore">Sophomore</option>
+                    <option value="Junior">Junior</option>
+                    <option value="Senior">Senior</option>
+                </select>
+                <br><br>
+                <label for="message">What are you most excited about?</label><br>
+                <textarea id="message" name="message" rows="4" cols="40"></textarea>
+                <br><br>
+                <input type="checkbox" id="secret" name="secret" value="yes">
+                <label for="secret">I promise to keep the Fox Day surprise secret.</label>
+                <br><br>
+                <button type="submit">Register for Fox Day</button>
+            </form>
+        </main>
+        <footer>
+            <p>Fox Day magic awaits - see you soon!</p>
+        </footer>
+    </body>
+</html>
